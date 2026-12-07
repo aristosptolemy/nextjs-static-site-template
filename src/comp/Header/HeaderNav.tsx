@@ -8,7 +8,7 @@ import { usePathname } from 'next/navigation'
 
 
 export default function HeaderNav() {
-  console.log(staticPages)
+  //console.log(staticPages)
   const pages = staticPages.sort((a, b) => a.orderNum - b.orderNum)
   const [open, setOpen] = useState(false)
   const navRef = useRef<HTMLDivElement>(null)

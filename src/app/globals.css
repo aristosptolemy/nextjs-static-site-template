@@ -1,6 +1,10 @@
 
 
 html {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 100%;
   min-height: 100%;
 }
 
@@ -11,8 +15,8 @@ body {
 }
 
 body {
-  min-height: 100%;
   display: flex;
+  flex: 1;
   flex-direction: column;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -31,5 +35,8 @@ a {
 
 
 .LayoutMain {
-  min-height: 10vh;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
