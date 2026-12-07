@@ -1,36 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Static Site Template
 
-## Getting Started
+Next.jsを使用した静的Webサイト制作向けのテンプレートです。
 
-First, run the development server:
+企業のホームページや個人サイトなど、さまざまなWebサイトのベースとして使用できます。
+
+特定のCMSやホスティングサービスに依存せず、用途に合わせて自由に拡張できる構成にしています。
+
+## 特徴
+
+- ヘッダー・フッターの共通化
+- 設定データを使用したナビゲーションリンクの生成
+- サイト設定の一元管理
+- メタデータの共通設定
+- 静的サイト生成（Static Export）
+- CMS・ホスティングサービスに依存しない構成
+
+## 使用技術
+
+- Next.js（App Router）
+- React
+- TypeScript
+- CSS Modules
+
+## 使用方法
+
+### プロジェクトの作成
+
+`create-next-app` を使用する場合
+
+```bash
+npx create-next-app@latest my-website --example https://github.com/aristosptolemy/nextjs-static-site-template
+```
+
+`git clone` を使用する場合
+
+```bash
+git clone https://github.com/aristosptolemy/nextjs-static-site-template.git my-website
+cd my-website
+npm install
+```
+
+### 開発サーバーの起動
+
+プロジェクトのディレクトリ内で以下のコマンドを実行してください。
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで `http://localhost:3000` にアクセスすることで、Webサイトを確認できます。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### サイト設定の変更
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+設定ファイルから、サイト名やURL、説明文、ナビゲーションリンクなどを変更してください。
 
-## Learn More
+必要に応じて、各ページやコンポーネント、スタイルを編集してください。
 
-To learn more about Next.js, take a look at the following resources:
+### ビルド
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`output: 'export'` を設定しているため、ビルド後は `out` ディレクトリに静的ファイルが生成されます。
 
-## Deploy on Vercel
+生成されたファイルを静的ホスティングサービスやWebサーバーに配置することで、Webサイトを公開できます。
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 注意事項
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+本テンプレートは静的サイト生成を前提としています。
+
+リクエスト時のサーバー処理など、Next.jsのStatic Exportに対応していない機能を使用する場合は、別途設定の変更が必要です。
+
+## 今後の追加予定
+
+- サイトマップの自動生成
+- その他、Webサイト制作で共通して使用する機能の追加
+
+## ライセンス
+
+MIT License
