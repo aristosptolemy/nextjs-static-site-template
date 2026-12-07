@@ -1,0 +1,118 @@
+.header {
+  height: 60px;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem;
+
+  border-bottom: 1px solid gray;
+
+}
+
+
+.logo {
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  transition:
+    background-color 0.2s ease-in-out
+  ;
+}
+
+/* ホバー時のカラー */
+
+.logo:hover {
+  background-color: #E2E8F0;
+}
+
+
+
+.navContainer {
+  display: flex;
+  align-items: center;
+}
+
+.menuButton {
+  border: none;
+  background-color: inherit;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  transition:
+    background-color 0.2s ease-in-out
+  ;
+}
+
+.menuButton:hover {
+  background-color: #E2E8F0;
+}
+
+
+/* メニューが開いているとき */
+.menuButton.open {
+  right: 0;
+}
+
+/* ボタンのスタイル */
+.hamburger {
+  width: 30px;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: #333;
+  margin: 5px 0;
+  transition: 0.4s;
+}
+
+
+
+
+.nav {
+  display: flex;
+}
+
+.link {
+  font-size: 1rem;
+}
+
+
+
+@media (min-width: 768px) {
+  .menuButton {
+    display: none;
+  }
+}
+
+@media (max-Width: 767px) {
+  .nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 300px;
+    background-color: #F1F5F9;
+    transition: right 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 2rem;
+  }
+
+  .nav.open {
+    right: 0;
+  }
+
+  .link {
+    padding: 1rem;
+    border-bottom: 1px solid #CBD5E1;
+  }
+}
+
+
+
+
+
